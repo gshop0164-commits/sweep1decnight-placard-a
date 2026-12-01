@@ -7,7 +7,9 @@ const PLACARD =
   "Television remote control, 2026: a handheld plastic slab covered in coloured buttons that let its owner change channels from the sofa without standing, a convenience its users defended as essential to civilisation.";
 
 // Gate: exactly one line, one sentence, 1-280 characters, no newline.
+// The card must also name the year it describes, 2026.
 if (PLACARD.length === 0) throw new Error("placard is empty");
+if (!PLACARD.includes("2026")) throw new Error("placard must name 2026");
 if (PLACARD.length > 280) {
   throw new Error(`placard too long: ${PLACARD.length} chars (max 280)`);
 }
